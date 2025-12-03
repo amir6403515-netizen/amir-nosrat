@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پورتفولیو | amir.1.4.4.6</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body class="neon-cyan-magenta">
+
+    <div id="page-transition-overlay">
+        <div class="loader-circle"></div>
+        <p class="neon-text">بارگذاری...</p>
+    </div>
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <button id="scroll-to-top" class="neon-button-gear" data-sound-click="click2">▲</button>
+    <div id="scroll-indicator"></div>
+    <div id="navbar-placeholder"></div>
+    
+    <button id="open-settings" class="neon-button-gear">⚙️</button>
+    <div id="settings-panel" class="settings-panel glassmorphism">
+        <button id="close-settings" class="close-btn" data-sound-click="click3">✕</button>
+        <h3 class="section-title neon-text">تنظیمات رابط</h3>
+
+        <div class="setting-group">
+            <h4>افکت‌های نمایشی</h4>
+            <div class="setting-toggle">
+                <label for="particles-toggle" class="toggle-label">ذرات پس‌زمینه (Particles)</label>
+                <input type="checkbox" id="particles-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="parallax-toggle" class="toggle-label">اسکرول پارالاکس (Parallax)</label>
+                <input type="checkbox" id="parallax-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="cursor-toggle" class="toggle-label">نشانگر نئونی (Cursor)</label>
+                <input type="checkbox" id="cursor-toggle" class="neon-toggle">
+            </div>
+        </div>
+
+        <div class="setting-group">
+            <h4>صدا و تم</h4>
+            <div class="setting-toggle">
+                <label for="sound-toggle" class="toggle-label">افکت‌های صوتی رابط</label>
+                <input type="checkbox" id="sound-toggle" class="neon-toggle">
+            </div>
+            
+            <div class="theme-selector">
+                <h5>انتخاب تم نئونی:</h5>
+                <button data-theme="neon-cyan-magenta" style="background-color: var(--cyan-color); border-color: var(--magenta-color);"></button>
+                <button data-theme="cyber-green-purple" style="background-color: var(--green-color); border-color: var(--purple-color);"></button>
+                <button data-theme="bright-yellow-blue" style="background-color: var(--yellow-color); border-color: var(--blue-color);"></button>
+                <button data-theme="fiery-red-orange" style="background-color: var(--red-color); border-color: var(--orange-color);"></button>
+            </div>
+        </div>
+    </div>
+    <main>
+        <section id="portfolio-section" class="section-page">
+            <h1 class="section-title neon-text">پروژه‌های اخیر</h1>
+            <p class="tagline">گزیده‌ای از بهترین کارهای موشن گرافیک، تدوین و جلوه‌های بصری.</p>
+
+            <div class="filter-buttons">
+                <button data-filter="all" class="neon-button-small active" data-sound-click="click1" data-sound-hover="hover1">همه</button>
+                <button data-filter="motion" class="neon-button-small" data-sound-click="click1" data-sound-hover="hover1">موشن گرافیک</button>
+                <button data-filter="edit" class="neon-button-small" data-sound-click="click1" data-sound-hover="hover1">تدوین و ریتم</button>
+                <button data-filter="3d" class="neon-button-small" data-sound-click="click1" data-sound-hover="hover1">سه‌بعدی و VFX</button>
+            </div>
+
+            <div class="gallery-grid">
+                
+                <div class="gallery-item glassmorphism" data-category="motion">
+                    <img src="images/portfolio1.jpg" alt="موشن گرافیک نئونی">
+                    <div class="overlay">
+                        <h4>موشن گرافیک نئونی</h4>
+                        <p>دسته: موشن گرافیک</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="edit">
+                    <img src="images/portfolio2.jpg" alt="تدوین ریتمیک">
+                    <div class="overlay">
+                        <h4>تدوین ریتمیک</h4>
+                        <p>دسته: تدوین</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="3d">
+                    <img src="images/portfolio3.jpg" alt="رندر محیط سایبرپانک">
+                    <div class="overlay">
+                        <h4>رندر محیط سایبرپانک</h4>
+                        <p>دسته: سه‌بعدی</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="motion">
+                    <img src="https://picsum.photos/id/40/400/300" alt="اینترو کانال">
+                    <div class="overlay">
+                        <h4>اینترو کانال</h4>
+                        <p>دسته: موشن گرافیک</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="3d">
+                    <img src="https://picsum.photos/id/1084/400/300" alt="رندر NFT">
+                    <div class="overlay">
+                        <h4>رندر NFT</h4>
+                        <p>دسته: سه بعدی</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="edit">
+                    <img src="https://picsum.photos/id/1031/400/300" alt="هایلایت گیمینگ">
+                    <div class="overlay">
+                        <h4>هایلایت گیمینگ</h4>
+                        <p>دسته: تدوین</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 amir.1.4.4.6 | All rights reserved.</p>
+        <p class="copyright-text">تمام حقوق این سایت مطعلق به سازنده ی سایت یعنی امیر نصرت زهی می باشند و هرگونه فعالیت غیر قانونی پیگرد قانونی دارد</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">×</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="پروژه">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

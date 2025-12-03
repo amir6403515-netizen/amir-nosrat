@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سوالات متداول (FAQ) | amir.1.4.4.6</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body class="neon-cyan-magenta">
+
+    <div id="page-transition-overlay">
+        <div class="loader-circle"></div>
+        <p class="neon-text">بارگذاری...</p>
+    </div>
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <button id="scroll-to-top" data-sound-click="click2">▲</button>
+    <div id="scroll-indicator"></div>
+    <div id="navbar-placeholder"></div>
+
+    <button id="open-settings" class="neon-button-gear">⚙️</button>
+    <div id="settings-panel" class="settings-panel glassmorphism">
+        <button id="close-settings" class="close-btn" data-sound-click="click3">✕</button>
+        <h3 class="section-title neon-text">تنظیمات رابط</h3>
+
+        <div class="setting-group">
+            <h4>افکت‌های نمایشی</h4>
+            <div class="setting-toggle">
+                <label for="particles-toggle" class="toggle-label">ذرات پس‌زمینه (Particles)</label>
+                <input type="checkbox" id="particles-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="parallax-toggle" class="toggle-label">اسکرول پارالاکس (Parallax)</label>
+                <input type="checkbox" id="parallax-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="cursor-toggle" class="toggle-label">نشانگر نئونی (Cursor)</label>
+                <input type="checkbox" id="cursor-toggle" class="neon-toggle">
+            </div>
+        </div>
+
+        <div class="setting-group">
+            <h4>صدا و تم</h4>
+            <div class="setting-toggle">
+                <label for="sound-toggle" class="toggle-label">افکت‌های صوتی رابط</label>
+                <input type="checkbox" id="sound-toggle" class="neon-toggle">
+            </div>
+            
+            <div class="theme-selector">
+                <h5>انتخاب تم نئونی:</h5>
+                <button data-theme="neon-cyan-magenta" style="background-color: var(--cyan-color); border-color: var(--magenta-color);"></button>
+                <button data-theme="cyber-green-purple" style="background-color: var(--green-color); border-color: var(--purple-color);"></button>
+                <button data-theme="bright-yellow-blue" style="background-color: var(--yellow-color); border-color: var(--blue-color);"></button>
+                <button data-theme="fiery-red-orange" style="background-color: var(--red-color); border-color: var(--orange-color);"></button>
+            </div>
+        </div>
+    </div>
+    <section id="faq-main" class="section-page">
+        <h1 class="section-title neon-text">سوالات متداول (FAQ)</h1>
+        <p class="tagline">پاسخ‌هایی سریع به پرتکرارترین سؤالات شما.</p>
+
+        <div class="faq-container">
+            
+            <div class="faq-card" data-sound-hover="hover2">
+                <div class="faq-question">
+                    <span>مدت زمان تحویل پروژه‌های موشن گرافیک چقدر است؟</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>زمان تحویل پروژه‌ها کاملاً به پیچیدگی و طول ویدیو بستگی دارد. پروژه‌های ساده بین ۲ تا ۴ روز و پروژه‌های پیچیده (مانند VFX سنگین) بین ۷ تا ۱۴ روز کاری زمان می‌برند. پس از مشاوره، یک زمان‌بندی دقیق به شما اعلام خواهد شد.</p>
+                </div>
+            </div>
+
+            <div class="faq-card" data-sound-hover="hover2">
+                <div class="faq-question">
+                    <span>چگونه می‌توانم یک پروژه را ثبت و شروع کنم؟</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>بهترین راه، مراجعه به صفحه "تماس" و تکمیل فرم درخواست پروژه است. پس از آن، جزئیات شما بررسی شده و یک جلسه مشاوره رایگان برای تعیین اهداف، قیمت و زمان‌بندی پروژه ترتیب داده می‌شود.</p>
+                </div>
+            </div>
+
+            <div class="faq-card" data-sound-hover="hover2">
+                <div class="faq-question">
+                    <span>آیا پروژه‌های سه بعدی و رندرینگ سنگین را می‌پذیرید؟</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>بله، تخصص اصلی ما در خلق جلوه‌های بصری و رندرهای سه‌بعدی با تمرکز بر فضاهای نئونی و سایبرپانک است. با استفاده از GPU Rendering، تلاش می‌کنیم تا زمان رندرینگ را به حداقل برسانیم.</p>
+                </div>
+            </div>
+
+            <div class="faq-card" data-sound-hover="hover2">
+                <div class="faq-question">
+                    <span>فرمت‌های خروجی و فایل‌های سورس چگونه ارائه می‌شوند؟</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>شما خروجی نهایی را با فرمت‌های رایج (مانند MP4، MOV با کدک ProRes) دریافت خواهید کرد. همچنین، فایل‌های سورس (Source Files) مانند فایل‌های After Effects در صورت درخواست شما، تحویل داده می‌شوند.</p>
+                </div>
+            </div>
+
+            <div class="faq-card" data-sound-hover="hover2">
+                <div class="faq-question">
+                    <span>هزینه پروژه‌ها چطور محاسبه می‌شود؟</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>قیمت‌گذاری بر اساس متغیرهایی چون: زمان مورد نیاز، نوع جلوه‌های بصری، طول ویدیو، و وجود یا عدم وجود سناریونویسی تعیین می‌شود. بهترین راه، تکمیل فرم تماس برای دریافت پیش‌فاکتور دقیق است.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 amir.1.4.4.6 | All rights reserved.</p>
+        <p class="copyright-text">تمام حقوق این سایت مطعلق به سازنده ی سایت یعنی امیر نصرت زهی می باشند و هرگونه فعالیت غیر قانونی پیگرد قانونی دارد</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

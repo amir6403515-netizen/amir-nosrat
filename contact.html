@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تماس با ما | amir.1.4.4.6</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body class="neon-cyan-magenta">
+
+    <div id="page-transition-overlay">
+        <div class="loader-circle"></div>
+        <p class="neon-text">بارگذاری...</p>
+    </div>
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <button id="scroll-to-top" data-sound-click="click2">▲</button>
+    <div id="scroll-indicator"></div>
+    <div id="navbar-placeholder"></div>
+    
+    <button id="open-settings" class="neon-button-gear">⚙️</button>
+    <div id="settings-panel" class="settings-panel glassmorphism">
+        <button id="close-settings" class="close-btn" data-sound-click="click3">✕</button>
+        <h3 class="section-title neon-text">تنظیمات رابط</h3>
+
+        <div class="setting-group">
+            <h4>افکت‌های نمایشی</h4>
+            <div class="setting-toggle">
+                <label for="particles-toggle" class="toggle-label">ذرات پس‌زمینه (Particles)</label>
+                <input type="checkbox" id="particles-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="parallax-toggle" class="toggle-label">اسکرول پارالاکس (Parallax)</label>
+                <input type="checkbox" id="parallax-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="cursor-toggle" class="toggle-label">نشانگر نئونی (Cursor)</label>
+                <input type="checkbox" id="cursor-toggle" class="neon-toggle">
+            </div>
+        </div>
+
+        <div class="setting-group">
+            <h4>صدا و تم</h4>
+            <div class="setting-toggle">
+                <label for="sound-toggle" class="toggle-label">افکت‌های صوتی رابط</label>
+                <input type="checkbox" id="sound-toggle" class="neon-toggle">
+            </div>
+            
+            <div class="theme-selector">
+                <h5>انتخاب تم نئونی:</h5>
+                <button data-theme="neon-cyan-magenta" style="background-color: var(--cyan-color); border-color: var(--magenta-color);"></button>
+                <button data-theme="cyber-green-purple" style="background-color: var(--green-color); border-color: var(--purple-color);"></button>
+                <button data-theme="bright-yellow-blue" style="background-color: var(--yellow-color); border-color: var(--blue-color);"></button>
+                <button data-theme="fiery-red-orange" style="background-color: var(--red-color); border-color: var(--orange-color);"></button>
+            </div>
+        </div>
+    </div>
+    <main>
+        <section id="contact-form-section" class="section-page glassmorphism">
+            <h1 class="section-title neon-text">تماس با ما</h1>
+            <p class="tagline">برای دریافت مشاوره و ثبت سفارش، فرم زیر را تکمیل کنید.</p>
+            
+            <form id="project-form" class="project-form">
+                <input type="text" id="name" name="name" placeholder="نام و نام خانوادگی (الزامی)" required>
+                
+                <input type="email" id="email" name="email" placeholder="آدرس ایمیل (الزامی)" required>
+                
+                <input type="text" id="subject" name="subject" placeholder="موضوع پروژه">
+                
+                <textarea id="details" name="details" placeholder="شرح کامل نیازهای پروژه شما (الزامی)" required></textarea>
+                
+                <button type="submit" class="neon-button" data-sound-click="click1" data-sound-hover="hover1">ارسال درخواست</button>
+                
+                <div id="form-message"></div> 
+            </form>
+            
+        </section>
+        
+        <section id="contact-info" class="section-page">
+             <h2 class="section-title neon-text-dark">اطلاعات مستقیم</h2>
+             <div style="text-align: center; font-size: 1.1em;">
+                 <p>ایمیل مستقیم: <span class="neon-text">amir.1.4.4.6@example.com</span></p>
+                 <p>آیدی تلگرام: <span class="neon-text">@amir1446_admin</span></p>
+             </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2025 amir.1.4.4.6 | All rights reserved.</p>
+        <p class="copyright-text">تمام حقوق این سایت مطعلق به سازنده ی سایت یعنی امیر نصرت زهی می باشند و هرگونه فعالیت غیر قانونی پیگرد قانونی دارد</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

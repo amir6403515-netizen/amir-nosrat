@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه خانه | amir.1.4.4.6</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script> 
+</head>
+<body class="neon-cyan-magenta">
+    
+    <div id="page-transition-overlay">
+        <div class="loader-circle"></div>
+        <p class="neon-text">بارگذاری...</p>
+    </div>
+
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <button id="scroll-to-top" class="neon-button-gear" data-sound-click="click2">▲</button>
+    <div id="scroll-indicator"></div>
+
+    <div id="navbar-placeholder"></div>
+
+    <button id="open-settings" class="neon-button-gear">⚙️</button>
+    <div id="settings-panel" class="settings-panel glassmorphism">
+        <button id="close-settings" class="close-btn" data-sound-click="click3">✕</button>
+        <h3 class="section-title neon-text">تنظیمات رابط</h3>
+
+        <div class="setting-group">
+            <h4>افکت‌های نمایشی</h4>
+            <div class="setting-toggle">
+                <label for="particles-toggle" class="toggle-label">ذرات پس‌زمینه (Particles)</label>
+                <input type="checkbox" id="particles-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="parallax-toggle" class="toggle-label">اسکرول پارالاکس (Parallax)</label>
+                <input type="checkbox" id="parallax-toggle" class="neon-toggle">
+            </div>
+            <div class="setting-toggle">
+                <label for="cursor-toggle" class="toggle-label">نشانگر نئونی (Cursor)</label>
+                <input type="checkbox" id="cursor-toggle" class="neon-toggle">
+            </div>
+        </div>
+
+        <div class="setting-group">
+            <h4>صدا و تم</h4>
+            <div class="setting-toggle">
+                <label for="sound-toggle" class="toggle-label">افکت‌های صوتی رابط</label>
+                <input type="checkbox" id="sound-toggle" class="neon-toggle">
+            </div>
+            
+            <div class="theme-selector">
+                <h5>انتخاب تم نئونی:</h5>
+                <button data-theme="neon-cyan-magenta" style="background-color: var(--cyan-color); border-color: var(--magenta-color);"></button>
+                <button data-theme="cyber-green-purple" style="background-color: var(--green-color); border-color: var(--purple-color);"></button>
+                <button data-theme="bright-yellow-blue" style="background-color: var(--yellow-color); border-color: var(--blue-color);"></button>
+                <button data-theme="fiery-red-orange" style="background-color: var(--red-color); border-color: var(--orange-color);"></button>
+            </div>
+        </div>
+    </div>
+    <main>
+        <section id="hero-section" class="section-page glassmorphism">
+            <div class="hero-content">
+                <h1 class="neon-text-logo-large">amir.1.4.4.6</h1>
+                <p class="typewriter-container"><span id="typewriter-text" class="neon-text"></span></p>
+                <a href="portfolio.html" class="neon-button-large" data-sound-click="click1" data-sound-hover="hover1">مشاهده پورتفولیو</a>
+            </div>
+            <div class="hero-slider-container">
+                <div class="slide active">
+                    <img src="images/hero1.jpg" alt="Cyberpunk Cityscape">
+                </div>
+                <div class="slide">
+                    <img src="images/hero2.jpg" alt="Neon Glitch Effect">
+                </div>
+            </div>
+        </section>
+        
+        <section id="about-me" class="section-page">
+            <h2 class="section-title neon-text-dark">درباره من</h2>
+            <div class="about-content">
+                <div class="bio-text parallax-element" data-depth="0.1">
+                    <p>من **امیر نصرت زهی** هستم؛ یک هنرمند دیجیتال با تمرکز بر خلق جلوه‌های بصری (VFX) و موشن گرافیک با تم **سایبرپانک نئونی**.</p>
+                    <p>با بیش از **۴ سال تجربه**، متخصص در ترکیب ویرایش ریتمیک ویدیو با افکت‌های نئونی، گلیچ و سه‌بعدی هستم تا محتوایی خیره‌کننده و منحصربه‌فرد برای برندها و هنرمندان خلق کنم.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card glassmorphism">
+                        <span class="counter" data-target="70">0</span>
+                        <p>پروژه موفق</p>
+                    </div>
+                    <div class="stat-card glassmorphism">
+                        <span class="counter" data-target="4">0</span>
+                        <p>سال تجربه</p>
+                    </div>
+                    <div class="stat-card glassmorphism">
+                        <span class="counter" data-target="2500">0</span>
+                        <p>ساعت رندرینگ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-page glassmorphism">
+            <h2 class="section-title neon-text">مهارت‌های تخصصی</h2>
+            <div class="skills-list">
+                <div class="skill">
+                    <span class="skill-name">Adobe After Effects</span>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar neon-cyan" data-width="95%"></div>
+                    </div>
+                    <span class="skill-percentage" data-percent="95">0%</span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Adobe Premiere Pro</span>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar neon-magenta" data-width="90%"></div>
+                    </div>
+                    <span class="skill-percentage" data-percent="90">0%</span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">DaVinci Resolve (Color Grading)</span>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar neon-cyan" data-width="85%"></div>
+                    </div>
+                    <span class="skill-percentage" data-percent="85">0%</span>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Blender / Cinema 4D (3D)</span>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar neon-magenta" data-width="70%"></div>
+                    </div>
+                    <span class="skill-percentage" data-percent="70">0%</span>
+                </div>
+            </div>
+        </section>
+        
+        <section id="experience" class="section-page">
+            <h2 class="section-title neon-text-dark">مسیر شغلی</h2>
+            <div class="timeline">
+                <div class="timeline-item right">
+                    <div class="timeline-content glassmorphism parallax-element" data-depth="0.05">
+                        <span class="year neon-text">2023 - اکنون</span>
+                        <h3>آغاز فعالیت مستقل (Freelance)</h3>
+                        <p>تاسیس استودیوی شخصی و ارائه خدمات موشن گرافیک و تدوین با تمرکز بر بازارهای بین‌المللی.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content glassmorphism parallax-element" data-depth="0.05">
+                        <span class="year neon-text">2021 - 2023</span>
+                        <h3>تمرکز بر VFX و 3D</h3>
+                        <p>کسب مهارت‌های پیشرفته در جلوه‌های بصری سه‌بعدی و ترکیب آن با انیمیشن‌های ۲بعدی.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content glassmorphism parallax-element" data-depth="0.05">
+                        <span class="year neon-text">2019 - 2021</span>
+                        <h3>شروع با تدوین و Premiere Pro</h3>
+                        <p>یادگیری اصول تدوین حرفه‌ای و ورود به دنیای تولید محتوای ویدیویی.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="neon-popup" class="neon-popup-overlay">
+        <div class="neon-popup glassmorphism">
+            <button class="popup-close">✕</button>
+            <h3 class="neon-text">اطلاعیه مهم</h3>
+            <p>تمامی لینک‌های دانلود محتوای صوتی و ذرات، به دلیل محدودیت‌های هاست، به آدرس‌های معتبر Google Drive ارجاع داده شده‌اند.</p>
+            <p style="font-size: 0.8em; margin-top: 10px;">با کلیک روی دکمه‌های رابط، افکت‌های صوتی را تجربه کنید!</p>
+        </div>
+    </div>
+    
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">×</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="پروژه">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 amir.1.4.4.6 | All rights reserved.</p>
+        <p class="copyright-text">تمام حقوق این سایت مطعلق به سازنده ی سایت یعنی امیر نصرت زهی می باشند و هرگونه فعالیت غیر قانونی پیگرد قانونی دارد</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

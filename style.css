@@ -1,0 +1,1208 @@
+:root {
+    /* Font Base */
+    --font-family-base: 'Vazirmatn', sans-serif;
+
+    /* General Colors (Fallback) */
+    --background-color: #000000;
+    --text-color: #ffffff;
+    --secondary-color: #aaaaaa;
+    --glass-background: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.2);
+
+    /* Shadow Base */
+    --neon-shadow-base: 0 0 5px;
+    --neon-shadow-strong: 0 0 10px;
+    --neon-shadow-intense: 0 0 15px;
+}
+
+/* ----------------------------------
+ * تم اصلی: Cyan-Magenta
+ * ---------------------------------- */
+.neon-cyan-magenta {
+    --primary-color: #00ffff; /* Cyan */
+    --secondary-neon-color: #ff00ff; /* Magenta */
+    --neon-shadow-color: rgba(0, 255, 255, 0.8);
+    --neon-shadow-strong-color: rgba(255, 0, 255, 0.8);
+    --cyan-color: #00ffff;
+    --magenta-color: #ff00ff;
+    --purple-color: #8a2be2;
+    --green-color: #00ff40;
+    --yellow-color: #ffff00;
+    --blue-color: #0080ff;
+    --red-color: #ff3300;
+    --orange-color: #ff8c00;
+}
+
+/* ----------------------------------
+ * سایر تم‌ها (برای تنظیمات)
+ * ---------------------------------- */
+.cyber-green-purple {
+    --primary-color: #00ff40; /* Green */
+    --secondary-neon-color: #8a2be2; /* BlueViolet/Purple */
+    --neon-shadow-color: rgba(0, 255, 64, 0.8);
+    --neon-shadow-strong-color: rgba(138, 43, 226, 0.8);
+}
+
+.bright-yellow-blue {
+    --primary-color: #ffff00; /* Yellow */
+    --secondary-neon-color: #0080ff; /* Bright Blue */
+    --neon-shadow-color: rgba(255, 255, 0, 0.8);
+    --neon-shadow-strong-color: rgba(0, 128, 255, 0.8);
+}
+
+.fiery-red-orange {
+    --primary-color: #ff3300; /* Fiery Red */
+    --secondary-neon-color: #ff8c00; /* Dark Orange */
+    --neon-shadow-color: rgba(255, 51, 0, 0.8);
+    --neon-shadow-strong-color: rgba(255, 140, 0, 0.8);
+}
+
+
+/* ----------------------------------
+ * Base Styles
+ * ---------------------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family-base);
+    transition: background-color 0.4s ease, border-color 0.4s ease; /* برای انیمیشن تم */
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* ----------------------------------
+ * Utility Classes
+ * ---------------------------------- */
+.neon-text {
+    color: var(--primary-color);
+    text-shadow: var(--neon-shadow-base) var(--primary-color), var(--neon-shadow-strong) var(--secondary-neon-color);
+    transition: text-shadow 0.4s ease;
+}
+
+.neon-text-dark {
+    color: var(--text-color);
+    text-shadow: var(--neon-shadow-base) var(--secondary-neon-color);
+    transition: text-shadow 0.4s ease;
+}
+
+.neon-text-logo {
+    font-family: monospace;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-shadow: var(--neon-shadow-base) var(--primary-color), 0 0 10px var(--secondary-neon-color);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.neon-text-logo-large {
+    font-family: monospace;
+    font-size: 4em;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-shadow: 
+        var(--neon-shadow-base) var(--primary-color), 
+        0 0 20px var(--primary-color), 
+        0 0 40px var(--secondary-neon-color);
+    letter-spacing: 2px;
+}
+
+.glassmorphism {
+    background: var(--glass-background);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 15px;
+}
+
+.section-page {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+.section-title {
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    text-align: center;
+    color: var(--secondary-color);
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+
+/* ----------------------------------
+ * Neon Buttons
+ * ---------------------------------- */
+.neon-button, .neon-button-large, .neon-button-small, .neon-button-gear {
+    cursor: pointer;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    background-color: transparent;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 
+        var(--neon-shadow-base) var(--primary-color), 
+        0 0 10px var(--secondary-neon-color) inset;
+    outline: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.neon-button:hover, .neon-button-large:hover, .neon-button-small:hover, .neon-button-gear:hover {
+    color: var(--background-color);
+    background-color: var(--primary-color);
+    text-shadow: none;
+    box-shadow: 
+        0 0 15px var(--primary-color), 
+        0 0 25px var(--secondary-neon-color);
+}
+
+.neon-button-large {
+    font-size: 1.2em;
+    padding: 15px 30px;
+    margin-top: 30px;
+}
+
+.neon-button-small {
+    font-size: 0.9em;
+    padding: 8px 15px;
+}
+
+.neon-button-gear {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    border-radius: 50%;
+    border-width: 1px;
+}
+
+/* ----------------------------------
+ * Navigation Bar
+ * ---------------------------------- */
+#main-navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    border-radius: 0;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.neon-link {
+    text-decoration: none;
+    color: var(--text-color);
+    padding: 5px 0;
+    transition: all 0.3s ease;
+    position: relative;
+    font-weight: 500;
+}
+
+.neon-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    right: 0;
+    background-color: var(--primary-color);
+    box-shadow: var(--neon-shadow-base) var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.neon-link:hover, .neon-link.active {
+    color: var(--primary-color);
+}
+
+.neon-link:hover::after, .neon-link.active::after {
+    width: 100%;
+    left: 0;
+    right: auto;
+}
+
+/* ----------------------------------
+ * Cursor Dot (Fixes for smoothness)
+ * ---------------------------------- */
+.cursor-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 5000;
+    transition: width 0.3s ease, height 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: var(--neon-shadow-base) var(--primary-color);
+    /* Performance: only transform should update rapidly */
+}
+
+/* ----------------------------------
+ * Scroll to Top Button & Indicator
+ * ---------------------------------- */
+#scroll-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 40;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2em;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    border-radius: 50%;
+    padding: 0;
+}
+
+#scroll-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+#scroll-indicator {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    box-shadow: 0 0 5px var(--primary-color);
+    z-index: 50;
+    width: 0;
+    transition: none; /* برای عملکرد بهتر باید transition حذف شود */
+}
+
+/* ----------------------------------
+ * Page Transition Overlay
+ * ---------------------------------- */
+#page-transition-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-color);
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease-in-out;
+}
+
+#page-transition-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.loader-circle {
+    border: 4px solid var(--secondary-neon-color);
+    border-top: 4px solid var(--primary-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ----------------------------------
+ * Settings Panel
+ * ---------------------------------- */
+#settings-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 300px;
+    padding: 20px;
+    z-index: 900;
+    transform: translateX(-100%);
+    transition: transform 0.4s ease-in-out;
+    border-radius: 0;
+    border-left: none;
+    border-top: none;
+    border-bottom: none;
+}
+
+#settings-panel.open {
+    transform: translateX(0);
+}
+
+#settings-panel .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+#settings-panel .close-btn:hover {
+    color: var(--primary-color);
+}
+
+.setting-group {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px dashed var(--glass-border);
+}
+
+.setting-group h4 {
+    margin-bottom: 15px;
+    color: var(--secondary-neon-color);
+}
+
+.setting-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.toggle-label {
+    font-size: 0.9em;
+    color: var(--secondary-color);
+}
+
+/* Neon Toggle Switch Styling */
+.neon-toggle {
+    appearance: none;
+    -webkit-appearance: none;
+    position: relative;
+    width: 40px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: var(--secondary-color);
+    cursor: pointer;
+    transition: background-color 0.4s;
+    outline: none;
+}
+
+.neon-toggle:before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    right: 20px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--background-color);
+    transition: right 0.4s;
+}
+
+.neon-toggle:checked {
+    background-color: var(--primary-color);
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+.neon-toggle:checked:before {
+    right: 2px;
+    box-shadow: 0 0 5px var(--background-color);
+}
+
+/* Theme Selector */
+.theme-selector {
+    margin-top: 15px;
+}
+.theme-selector h5 {
+    font-size: 1em;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+.theme-selector button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.3s;
+    background-color: transparent !important; /* رنگ اصلی را از متغیر بگیرد */
+}
+.theme-selector button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px currentColor;
+}
+
+
+/* ----------------------------------
+ * Index Page (Hero)
+ * ---------------------------------- */
+#hero-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.typewriter-container {
+    height: 1.5em; 
+    margin: 20px 0;
+}
+
+#typewriter-text {
+    font-size: 1.8em;
+    font-weight: 300;
+    display: inline-block;
+    border-right: 3px solid var(--primary-color);
+    padding-right: 5px;
+    animation: blink-caret .75s step-end infinite;
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: var(--primary-color) }
+}
+
+.hero-slider-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+    opacity: 0.2;
+}
+
+.hero-slider-container .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.hero-slider-container .slide.active {
+    opacity: 1;
+}
+
+.hero-slider-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.6) grayscale(0.2);
+}
+
+/* ----------------------------------
+ * Index Page (About & Stats)
+ * ---------------------------------- */
+#about-me {
+    margin-top: 50px;
+}
+
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.bio-text {
+    flex: 2;
+    font-size: 1.1em;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.stats-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: center;
+}
+
+.stat-card {
+    padding: 20px 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stat-card span {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-shadow: var(--neon-shadow-base) var(--primary-color);
+}
+
+.stat-card p {
+    font-size: 0.9em;
+    color: var(--secondary-color);
+}
+
+/* ----------------------------------
+ * Index Page (Skills)
+ * ---------------------------------- */
+#skills {
+    margin-top: 50px;
+    padding: 50px 5%;
+}
+
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill-name {
+    font-size: 1.1em;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.progress-bar-container {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    height: 10px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0;
+    border-radius: 10px;
+    transition: width 1.5s ease-out;
+}
+
+.neon-cyan {
+    background-color: var(--primary-color);
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+.neon-magenta {
+    background-color: var(--secondary-neon-color);
+    box-shadow: 0 0 10px var(--secondary-neon-color);
+}
+
+.skill-percentage {
+    float: left;
+    margin-top: 5px;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-shadow: 0 0 5px var(--primary-color);
+    transition: color 0.4s ease;
+}
+
+/* ----------------------------------
+ * Index Page (Experience/Timeline)
+ * ---------------------------------- */
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 50px auto;
+    padding-bottom: 50px;
+}
+
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 2px;
+    background-color: var(--secondary-neon-color);
+    top: 0;
+    bottom: 0;
+    right: 50%;
+    margin-right: -1px;
+    box-shadow: 0 0 10px var(--secondary-neon-color);
+}
+
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.timeline-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    right: -7px;
+    background-color: var(--background-color);
+    border: 3px solid var(--primary-color);
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+.timeline-item.left {
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item.right {
+    left: 50%;
+    text-align: left;
+}
+
+.timeline-item.right::after {
+    left: -7px;
+}
+
+.timeline-item.right .timeline-content {
+    margin-left: 20px;
+}
+
+.timeline-item.left .timeline-content {
+    margin-right: 20px;
+}
+
+.timeline-content {
+    padding: 20px;
+    position: relative;
+}
+
+.timeline-content h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.timeline-content .year {
+    display: block;
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+
+/* ----------------------------------
+ * Services Page
+ * ---------------------------------- */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.service-card {
+    height: 350px;
+    perspective: 1000px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.service-card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden; 
+    backface-visibility: hidden;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-front {
+    z-index: 2;
+}
+
+.card-back {
+    background-color: var(--background-color);
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 0 20px rgba(var(--primary-color), 0.5);
+    transform: rotateY(180deg);
+    text-align: right;
+}
+
+.card-back ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    text-align: right;
+}
+
+.card-back ul li {
+    margin-bottom: 10px;
+    color: var(--secondary-color);
+    position: relative;
+    padding-right: 20px;
+}
+
+.card-back ul li::before {
+    content: '»';
+    color: var(--primary-color);
+    position: absolute;
+    right: 0;
+    text-shadow: 0 0 5px var(--primary-color);
+}
+
+
+/* ----------------------------------
+ * Portfolio Page (Gallery)
+ * ---------------------------------- */
+.filter-buttons {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.filter-buttons button {
+    margin: 5px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: opacity 0.3s ease; /* برای انیمیشن فیلتر */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 15px;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    border-top: 1px solid var(--primary-color);
+    text-align: right;
+}
+
+.gallery-item:hover .overlay {
+    transform: translateY(0);
+}
+
+.overlay h4 {
+    color: var(--primary-color);
+    text-shadow: var(--neon-shadow-base) var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.overlay p {
+    font-size: 0.9em;
+    color: var(--secondary-color);
+}
+
+/* Lightbox */
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.lightbox.open {
+    display: flex;
+}
+
+.lightbox-content {
+    max-width: 90%;
+    max-height: 90%;
+    position: relative;
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 80vh;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(var(--primary-color), 0.7);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+    text-shadow: 0 0 10px var(--primary-color);
+}
+
+.lightbox-close:hover {
+    opacity: 1;
+    text-shadow: 0 0 15px var(--primary-color);
+}
+
+.lightbox-caption {
+    color: var(--primary-color);
+    font-size: 1.2em;
+    text-shadow: var(--neon-shadow-base) var(--primary-color);
+}
+
+
+/* ----------------------------------
+ * FAQ Page (Accordion)
+ * ---------------------------------- */
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-card {
+    background: var(--glass-background);
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.faq-card:hover {
+    box-shadow: 0 0 15px rgba(var(--primary-color), 0.3);
+}
+
+.faq-card.active {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 20px rgba(var(--primary-color), 0.5);
+}
+
+.faq-question {
+    padding: 20px;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--text-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-card.active .faq-question span {
+    color: var(--primary-color);
+}
+
+.faq-icon {
+    font-size: 1.2em;
+    transition: transform 0.3s;
+    color: var(--primary-color);
+    text-shadow: 0 0 5px var(--primary-color);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+    padding: 0 20px;
+    color: var(--secondary-color);
+}
+
+.faq-answer p {
+    padding-bottom: 20px; /* برای جداسازی از آیتم بعدی */
+    line-height: 1.7;
+}
+
+/* ----------------------------------
+ * Tools Page
+ * ---------------------------------- */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.tool-card {
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(var(--primary-color), 0.5);
+}
+
+.tool-card h3 {
+    font-size: 3em;
+    margin-bottom: 5px;
+    color: var(--primary-color);
+    text-shadow: 0 0 10px var(--primary-color);
+}
+
+.tool-card h4 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: var(--secondary-neon-color);
+}
+
+.tool-card p {
+    font-size: 0.9em;
+    color: var(--secondary-color);
+}
+
+/* ----------------------------------
+ * Contact Page (Form)
+ * ---------------------------------- */
+.project-form {
+    max-width: 600px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+}
+
+.project-form input, .project-form textarea {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--secondary-neon-color);
+    color: var(--text-color);
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    outline: none;
+}
+
+.project-form input:focus, .project-form textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px rgba(var(--primary-color), 0.5);
+}
+
+.project-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+#form-message {
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--background-color);
+    transition: opacity 0.5s, padding 0.5s;
+    opacity: 0;
+    padding: 0;
+    border-radius: 5px;
+}
+
+#form-message.show-success {
+    opacity: 1;
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+}
+
+/* ----------------------------------
+ * Popup Notification
+ * ---------------------------------- */
+.neon-popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1500;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.neon-popup {
+    background: var(--glass-background);
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 0 20px var(--primary-color);
+}
+
+.popup-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.5em;
+    color: var(--text-color);
+    cursor: pointer;
+    background: none;
+    border: none;
+    text-shadow: 0 0 5px var(--secondary-neon-color);
+}
+
+/* ----------------------------------
+ * Footer
+ * ---------------------------------- */
+footer {
+    text-align: center;
+    padding: 40px 5%;
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: var(--secondary-color);
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+.copyright-text {
+    font-size: 0.8em;
+    margin-top: 10px;
+}
+
+
+/* ----------------------------------
+ * Media Queries (Responsive Design)
+ * ---------------------------------- */
+@media (max-width: 900px) {
+    .neon-text-logo-large {
+        font-size: 3em;
+    }
+    .about-content {
+        flex-direction: column;
+    }
+    .bio-text {
+        padding: 0;
+        margin-bottom: 20px;
+    }
+    .stats-grid {
+        width: 100%;
+    }
+    
+    .timeline::after {
+        left: 20px; /* خط وسط به چپ منتقل شود */
+    }
+    .timeline-item {
+        width: 100%;
+        padding-left: 50px;
+        padding-right: 5px;
+        left: 0 !important;
+        text-align: left !important;
+    }
+    .timeline-item::after {
+        left: 13px !important;
+        right: auto !important;
+    }
+    .timeline-item.right::after {
+         left: 13px;
+    }
+    .timeline-item.right .timeline-content,
+    .timeline-item.left .timeline-content {
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .nav-links {
+        display: none; /* در حالت موبایل منو مخفی شود */
+    }
+}
